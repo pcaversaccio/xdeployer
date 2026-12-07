@@ -25,7 +25,7 @@
   "engines": {
     "node": ">=14.0.0"
   },
-  "packageManager": "pnpm@12.24.0",
+  "packageManager": "pnpm@12.25.1",
   "scripts": {
     "prettier:check": "prettier -c \"**/*.{js,ts,md,sol,json,yml,yaml}\"",
     "prettier:fix": "prettier -w \"**/*.{js,ts,md,sol,json,yml,yaml}\"",
@@ -50,7 +50,7 @@
     "@types/mocha": "10.0.10",
     "@types/node": "26.6.11",
     "chai": "4.5.0",
-    "eslint": "10.15.0",
+    "eslint": "10.16.0",
     "eslint-config-prettier": "10.1.9",
     "ethers": "6.17.0",
     "globals": "17.14.0",
