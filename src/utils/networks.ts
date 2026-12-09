@@ -311,6 +311,10 @@ export const networksInfo = {
     url: "https://puppyscan.shib.io",
     chainId: 157,
   },
+  oysBioChainTestnet: {
+    url: "https://explorer-testnet.oys.bio",
+    chainId: 69798,
+  },
   ethMain: { url: "https://etherscan.io", chainId: 1 },
   bscMain: { url: "https://bscscan.com", chainId: 56 },
   opbnbMain: { url: "https://opbnb.bscscan.com", chainId: 204 },
@@ -587,6 +591,10 @@ export const networksInfo = {
   dotOneMain: {
     url: "https://dotscan.one",
     chainId: 505,
+  },
+  oysBioChainMain: {
+    url: "https://explorer.oys.bio",
+    chainId: 69797,
   },
 } as const;
 
