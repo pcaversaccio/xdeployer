@@ -315,6 +315,10 @@ export const networksInfo = {
     url: "https://explorer-testnet.oys.bio",
     chainId: 69798,
   },
+  alpenTestnet: {
+    url: "https://explorer.testnet.alpen.org",
+    chainId: 20310,
+  },
   ethMain: { url: "https://etherscan.io", chainId: 1 },
   bscMain: { url: "https://bscscan.com", chainId: 56 },
   opbnbMain: { url: "https://opbnb.bscscan.com", chainId: 204 },
@@ -595,6 +599,10 @@ export const networksInfo = {
   oysBioChainMain: {
     url: "https://explorer.oys.bio",
     chainId: 69797,
+  },
+  alpenMain: {
+    url: "https://explorer.mainnet.alpen.org",
+    chainId: 29032,
   },
 } as const;
 

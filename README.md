@@ -309,6 +309,7 @@ The current available networks are:
   - `tezosXTestnet`
   - `shibariumTestnet`
   - `oysBioChainTestnet`
+  - `alpenTestnet`
 - **EVM-Based Production Networks:**
   - `ethMain`
   - `bscMain`
@@ -414,6 +415,7 @@ The current available networks are:
   - `shibariumMain`
   - `dotOneMain`
   - `oysBioChainMain`
+  - `alpenMain`
 
 > [!IMPORTANT]
 > Note that you must ensure that your deployment account has sufficient funds on **all** target networks.
