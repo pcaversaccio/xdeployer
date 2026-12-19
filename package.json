@@ -50,7 +50,7 @@
     "@types/mocha": "10.0.10",
     "@types/node": "26.6.12",
     "chai": "4.5.0",
-    "eslint": "10.16.0",
+    "eslint": "10.17.0",
     "eslint-config-prettier": "10.2.0",
     "ethers": "6.17.0",
     "globals": "17.15.0",
