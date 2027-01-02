@@ -64,7 +64,7 @@
   },
   "peerDependencies": {
     "@nomicfoundation/hardhat-ethers": "^3.1.4",
-    "ethers": "^6.17.0",
+    "ethers": "^6.18.0",
     "hardhat": "^2.30.0"
   }
 }
